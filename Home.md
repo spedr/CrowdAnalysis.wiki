@@ -17,4 +17,4 @@ Após feito o parsing dos dados, esses são organizados em uma matriz de distân
 Compara-se a distância da pessoa `p1` na frame `f1` e pessoa `p1` na frame `f1+10`. Se não ocorre movimento é registrado uma parada.
 
 ***
-O programa foi testado nos seguintes [datasets](https://drive.google.com/drive/folders/0BwtI7QtKyhnCNEtNZnN3TDdJWGc) com seus respectivos outputs disponíveis em `\examples`
+O programa foi testado nos seguintes [datasets](https://drive.google.com/drive/folders/0BwtI7QtKyhnCNEtNZnN3TDdJWGc) com seus respectivos outputs disponíveis em `\outputs`.
